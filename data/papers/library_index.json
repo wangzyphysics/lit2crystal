@@ -1,0 +1,12 @@
+[
+  {
+    "paper_id": "test_LaH10",
+    "path": "data/library/test_LaH10",
+    "pdf_paths": [],
+    "si_paths": [],
+    "structure_files": [
+      "data/library/test_LaH10/H3S_POSCAR",
+      "data/library/test_LaH10/LaH10_250GPa.cif"
+    ]
+  }
+]
